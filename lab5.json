@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Smaug",
+    "coordinates": {
+      "x": 1,
+      "y": 42
+    },
+    "creationDate": "2024-05-10T15:22:00+03:00[Europe/Moscow]",
+    "age": 300,
+    "description": "Ancient greedy dragon",
+    "weight": 12500,
+    "character": "CUNNING",
+    "killer": {
+      "name": "Bard",
+      "height": 182,
+      "eyeColor": "BLUE"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Alduin",
+    "coordinates": {
+      "x": 155.0,
+      "y": -10
+    },
+    "creationDate": "2023-11-02T11:15:30+03:00[Europe/Moscow]",
+    "age": 1200,
+    "description": null,
+    "weight": 9800,
+    "character": "CHAOTIC",
+    "killer": null
+  },
+  {
+    "id": 3,
+    "name": "Toothless",
+    "coordinates": {
+      "x": 0.0,
+      "y": 0
+    },
+    "creationDate": "2025-01-18T23:05:00+03:00[Europe/Moscow]",
+    "age": 8,
+    "description": "Night Fury",
+    "weight": 450,
+    "character": "GOOD",
+    "killer": {
+      "name": "Hiccup",
+      "height": 175,
+      "eyeColor": null
+    }
+  }
+]
